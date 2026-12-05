@@ -1,0 +1,882 @@
+{
+  "n_users": 48000,
+  "n_bookings": 139993,
+  "n_completed": 136004,
+  "activation_rate": 0.43754166666666666,
+  "not_activated": 0.5624583333333333,
+  "primary_n": 20900,
+  "n_yes": 7255,
+  "n_no": 13645,
+  "k_yes": 1069,
+  "k_no": 5829,
+  "early_rate": 0.3471291866028708,
+  "churn_yes": 0.14734665747760164,
+  "churn_yes_lo": 0.13937700471735062,
+  "churn_yes_hi": 0.15568958001154057,
+  "churn_no": 0.42718944668376696,
+  "churn_no_lo": 0.41891094953680547,
+  "churn_no_hi": 0.4355089303158554,
+  "rr": 2.8992136910109725,
+  "rr_lo": 2.734022798430226,
+  "rr_hi": 3.074385491946723,
+  "rd": 0.27984278920616534,
+  "rd_lo": 0.26820588176606425,
+  "rd_hi": 0.29147969664626644,
+  "cm_yes": 49.25039007580979,
+  "cm_no": 19.116257969952365,
+  "jobs_yes": 2.6046864231564437,
+  "jobs_no": 0.9714181018688164,
+  "model": {
+    "ame": -0.22405749992408738,
+    "ame_lo": -0.23838436853038913,
+    "ame_hi": -0.21277352667214872,
+    "churn_reduction": 0.22405749992408738,
+    "churn_reduction_lo": 0.21277352667214872,
+    "churn_reduction_hi": 0.23838436853038913,
+    "log_or": -1.3210586900811951,
+    "or": 0.26685263812442606,
+    "or_lo": 0.2468090686232747,
+    "or_hi": 0.2885239625560929,
+    "X_columns": [
+      [
+        "acquisition_channel",
+        "organic"
+      ],
+      [
+        "city",
+        "Austin"
+      ],
+      [
+        "first_category",
+        "cleaning"
+      ]
+    ]
+  },
+  "std_churn_yes": 0.12911852022134818,
+  "std_churn_no": 0.34741420434403825,
+  "std_rd": 0.21829568412269007,
+  "std_coverage": 0.8014354066985646,
+  "std_strata": 122,
+  "payment_model": {
+    "pay_later": {
+      "or": 1.3047793743178409,
+      "or_lo": 1.18509945805927,
+      "or_hi": 1.4365454342821176
+    },
+    "wallet": {
+      "or": 0.8133614253826371,
+      "or_lo": 0.744724009436864,
+      "or_hi": 0.8883248020977903
+    },
+    "apple_pay": {
+      "or": 0.9488965026012303,
+      "or_lo": 0.8761078139872711,
+      "or_hi": 1.0277326126689796
+    },
+    "promo": {
+      "or": 0.9239818516969812,
+      "or_lo": 0.8359198236259764,
+      "or_hi": 1.0213209905252594
+    },
+    "reference": "card, organic, Austin, cleaning, no promo"
+  },
+  "payments": [
+    {
+      "segment": "apple_pay",
+      "users": 5515,
+      "churned": 1753,
+      "churn": 0.31786038077969175,
+      "lo": 0.30570117849781225,
+      "hi": 0.33027315350693315
+    },
+    {
+      "segment": "card",
+      "users": 8204,
+      "churned": 2756,
+      "churn": 0.33593369088249636,
+      "lo": 0.32579199919039,
+      "hi": 0.3462289618379028
+    },
+    {
+      "segment": "pay_later",
+      "users": 2875,
+      "churned": 1161,
+      "churn": 0.4038260869565217,
+      "lo": 0.3860301327923167,
+      "hi": 0.4218787149886798
+    },
+    {
+      "segment": "wallet",
+      "users": 4306,
+      "churned": 1228,
+      "churn": 0.2851834649326521,
+      "lo": 0.27189373839354974,
+      "hi": 0.29885614717069015
+    }
+  ],
+  "devices": [
+    {
+      "segment": "android",
+      "users": 7945,
+      "churned": 2605,
+      "churn": 0.3278791692888609,
+      "lo": 0.31764189856676656,
+      "hi": 0.33828280875159294
+    },
+    {
+      "segment": "ios",
+      "users": 9682,
+      "churned": 3262,
+      "churn": 0.33691386077256763,
+      "lo": 0.3275652406031653,
+      "hi": 0.3463918474417187
+    },
+    {
+      "segment": "web",
+      "users": 3273,
+      "churned": 1031,
+      "churn": 0.31500152765047357,
+      "lo": 0.29931208527261205,
+      "hi": 0.33112473535368864
+    }
+  ],
+  "promo_yes": {
+    "segment": "promo",
+    "users": 2657,
+    "churned": 931,
+    "churn": 0.35039518253669555,
+    "lo": 0.33248187373942323,
+    "hi": 0.36874047636213875
+  },
+  "promo_no": {
+    "segment": "no promo",
+    "users": 18243,
+    "churned": 5967,
+    "churn": 0.327084361124815,
+    "lo": 0.3203134072933108,
+    "hi": 0.3339281245671947
+  },
+  "bookings_1": {
+    "segment": "1",
+    "users": 13142,
+    "churned": 5628,
+    "churn": 0.42824532034697915,
+    "lo": 0.4198073795384752,
+    "hi": 0.4367251987941286
+  },
+  "bookings_2": {
+    "segment": "2+",
+    "users": 7758,
+    "churned": 1270,
+    "churn": 0.1637019850476927,
+    "lo": 0.1556352059446542,
+    "hi": 0.17210165485394807
+  },
+  "categories": [
+    {
+      "category": "appliance",
+      "users": 2028,
+      "early_rate": 0.20956607495069032,
+      "n_yes": 425,
+      "n_no": 1603,
+      "churn_yes": 0.5341176470588235,
+      "churn_yes_lo": 0.4865977448479527,
+      "churn_yes_hi": 0.5810262916261205,
+      "churn_no": 0.7429819089207735,
+      "churn_no_lo": 0.7210262477743963,
+      "churn_no_hi": 0.7637757389304538,
+      "rd": 0.20886426186195006,
+      "rr": 1.3910454241908756,
+      "cm_yes": 24.327035294117646,
+      "cm_no": 10.889968808484094
+    },
+    {
+      "category": "beauty",
+      "users": 4543,
+      "early_rate": 0.3537310147479639,
+      "n_yes": 1607,
+      "n_no": 2936,
+      "churn_yes": 0.14872433105164903,
+      "churn_yes_lo": 0.1321656460851153,
+      "churn_yes_hi": 0.16695848877705857,
+      "churn_no": 0.38385558583106266,
+      "churn_no_lo": 0.3664266837145239,
+      "churn_no_hi": 0.4015880283706442,
+      "rd": 0.23513125477941363,
+      "rr": 2.580987139876643,
+      "cm_yes": 32.78042314872433,
+      "cm_no": 14.8304325613079
+    },
+    {
+      "category": "cleaning",
+      "users": 7197,
+      "early_rate": 0.40919827705988604,
+      "n_yes": 2945,
+      "n_no": 4252,
+      "churn_yes": 0.048217317487266556,
+      "churn_yes_lo": 0.041051350208354924,
+      "churn_yes_hi": 0.056560403505374564,
+      "churn_no": 0.2530573847601129,
+      "churn_no_lo": 0.2402161851998764,
+      "churn_no_hi": 0.26634439731804455,
+      "rd": 0.20484006727284637,
+      "rr": 5.248267592384032,
+      "cm_yes": 73.71920203735144,
+      "cm_no": 31.04524459078081
+    },
+    {
+      "category": "handyman",
+      "users": 3664,
+      "early_rate": 0.24699781659388648,
+      "n_yes": 905,
+      "n_no": 2759,
+      "churn_yes": 0.3889502762430939,
+      "churn_yes_lo": 0.35772072193129023,
+      "churn_yes_hi": 0.42111862697175306,
+      "churn_no": 0.6223269300471185,
+      "churn_no_lo": 0.6040782481324273,
+      "churn_no_hi": 0.640235432391277,
+      "rd": 0.23337665380402456,
+      "rr": 1.6000166809450063,
+      "cm_yes": 31.905723756906077,
+      "cm_no": 13.80395070677782
+    },
+    {
+      "category": "tutoring",
+      "users": 3468,
+      "early_rate": 0.39590542099192616,
+      "n_yes": 1373,
+      "n_no": 2095,
+      "churn_yes": 0.07938820101966497,
+      "churn_yes_lo": 0.06623356050979483,
+      "churn_yes_hi": 0.09488998485664384,
+      "churn_no": 0.34272076372315036,
+      "churn_no_lo": 0.3227012048945352,
+      "churn_no_hi": 0.3633160724454985,
+      "rd": 0.2633325627034854,
+      "rr": 4.317023932035646,
+      "cm_yes": 35.19061908230153,
+      "cm_no": 14.201952267303101
+    }
+  ],
+  "channels_activation": [
+    {
+      "channel": "paid_social",
+      "users": 10452,
+      "not_activated": 0.709911978568695
+    },
+    {
+      "channel": "partner",
+      "users": 5775,
+      "not_activated": 0.5932467532467532
+    },
+    {
+      "channel": "paid_search",
+      "users": 10506,
+      "not_activated": 0.5701503902531887
+    },
+    {
+      "channel": "organic",
+      "users": 13474,
+      "not_activated": 0.5220424521300282
+    },
+    {
+      "channel": "referral",
+      "users": 7793,
+      "not_activated": 0.4013858591043244
+    }
+  ],
+  "by_channel": [
+    {
+      "channel": "organic",
+      "n_yes": 2332,
+      "n_no": 4080,
+      "churn_yes": 0.13936535162950256,
+      "churn_no": 0.42058823529411765,
+      "rr": 3.017882352941177
+    },
+    {
+      "channel": "paid_search",
+      "n_yes": 1466,
+      "n_no": 3027,
+      "churn_yes": 0.16302864938608458,
+      "churn_no": 0.4337628014535844,
+      "rr": 2.6606538365311914
+    },
+    {
+      "channel": "paid_social",
+      "n_yes": 754,
+      "n_no": 2250,
+      "churn_yes": 0.20954907161803712,
+      "churn_no": 0.4928888888888889,
+      "rr": 2.35214064697609
+    },
+    {
+      "channel": "partner",
+      "n_yes": 717,
+      "n_no": 1624,
+      "churn_yes": 0.18688981868898186,
+      "churn_no": 0.437192118226601,
+      "rr": 2.3393040952871114
+    },
+    {
+      "channel": "referral",
+      "n_yes": 1986,
+      "n_no": 2664,
+      "churn_yes": 0.10725075528700906,
+      "churn_no": 0.36824324324324326,
+      "rr": 3.4334792539017895
+    }
+  ],
+  "cm90_all": {
+    "gap_early_minus_not": 26.37036391699705,
+    "se": 0.4099900595084128,
+    "lo": 25.56678340036056,
+    "hi": 27.17394443363354
+  },
+  "cm365_all": {
+    "gap_early_minus_not": 117.72630690391416,
+    "se": 2.1833254231440202,
+    "lo": 113.44698907455188,
+    "hi": 122.00562473327645
+  },
+  "cm365_n": 5162,
+  "fulfillment": [
+    {
+      "city": "Phoenix",
+      "signups": 5338,
+      "first_attempts": 2150,
+      "attempt_rate": 0.40277257399775196,
+      "first_attempt_complete_rate": 0.6641860465116279,
+      "activation_rate_30d": 0.267515923566879,
+      "median_days_to_first_completed": 4.0
+    },
+    {
+      "city": "Miami",
+      "signups": 5840,
+      "first_attempts": 2897,
+      "attempt_rate": 0.49606164383561646,
+      "first_attempt_complete_rate": 0.8163617535381429,
+      "activation_rate_30d": 0.4049657534246575,
+      "median_days_to_first_completed": 3.0
+    },
+    {
+      "city": "Atlanta",
+      "signups": 5772,
+      "first_attempts": 2990,
+      "attempt_rate": 0.5180180180180181,
+      "first_attempt_complete_rate": 0.8414715719063545,
+      "activation_rate_30d": 0.4358974358974359,
+      "median_days_to_first_completed": 2.0
+    },
+    {
+      "city": "Chicago",
+      "signups": 7603,
+      "first_attempts": 4066,
+      "attempt_rate": 0.5347888991187689,
+      "first_attempt_complete_rate": 0.8475159862272503,
+      "activation_rate_30d": 0.45324214126002893,
+      "median_days_to_first_completed": 2.0
+    },
+    {
+      "city": "Denver",
+      "signups": 5481,
+      "first_attempts": 2938,
+      "attempt_rate": 0.5360335705163292,
+      "first_attempt_complete_rate": 0.8692988427501702,
+      "activation_rate_30d": 0.46597336252508664,
+      "median_days_to_first_completed": 2.0
+    },
+    {
+      "city": "Boston",
+      "signups": 5159,
+      "first_attempts": 2821,
+      "attempt_rate": 0.5468113975576662,
+      "first_attempt_complete_rate": 0.8606876993973768,
+      "activation_rate_30d": 0.47063384376817213,
+      "median_days_to_first_completed": 2.0
+    },
+    {
+      "city": "Austin",
+      "signups": 6699,
+      "first_attempts": 3665,
+      "attempt_rate": 0.5470965815793402,
+      "first_attempt_complete_rate": 0.8709413369713506,
+      "activation_rate_30d": 0.47648902821316613,
+      "median_days_to_first_completed": 2.0
+    },
+    {
+      "city": "Seattle",
+      "signups": 6108,
+      "first_attempts": 3464,
+      "attempt_rate": 0.5671250818598559,
+      "first_attempt_complete_rate": 0.8871247113163973,
+      "activation_rate_30d": 0.5031106745252129,
+      "median_days_to_first_completed": 2.0
+    }
+  ],
+  "tenure_pooled": [
+    {
+      "period": 0,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 21002,
+      "retention": 0.43754166666666666,
+      "contribution": 575334.85,
+      "gmv": 3411524.439999999
+    },
+    {
+      "period": 1,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 9900,
+      "retention": 0.20625,
+      "contribution": 310062.18000000005,
+      "gmv": 1722571.16
+    },
+    {
+      "period": 2,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 9642,
+      "retention": 0.200875,
+      "contribution": 301385.5800000001,
+      "gmv": 1674361.759999999
+    },
+    {
+      "period": 3,
+      "cohorts": 11,
+      "signups": 43911,
+      "retained": 8631,
+      "retention": 0.19655667144906744,
+      "contribution": 262232.45000000007,
+      "gmv": 1456848.3399999992
+    },
+    {
+      "period": 4,
+      "cohorts": 10,
+      "signups": 39927,
+      "retained": 7473,
+      "retention": 0.1871665790066872,
+      "contribution": 223163.84,
+      "gmv": 1239800.97
+    },
+    {
+      "period": 5,
+      "cohorts": 9,
+      "signups": 35806,
+      "retained": 6436,
+      "retention": 0.17974641121599733,
+      "contribution": 188421.0799999999,
+      "gmv": 1046783.6800000005
+    },
+    {
+      "period": 6,
+      "cohorts": 8,
+      "signups": 31816,
+      "retained": 5489,
+      "retention": 0.17252325873774202,
+      "contribution": 159188.25000000006,
+      "gmv": 884378.7199999996
+    },
+    {
+      "period": 7,
+      "cohorts": 7,
+      "signups": 27783,
+      "retained": 4682,
+      "retention": 0.16852031818018212,
+      "contribution": 131683.97999999998,
+      "gmv": 731576.3399999999
+    },
+    {
+      "period": 8,
+      "cohorts": 6,
+      "signups": 23784,
+      "retained": 3819,
+      "retention": 0.16057013118062563,
+      "contribution": 105293.45000000001,
+      "gmv": 584962.84
+    },
+    {
+      "period": 9,
+      "cohorts": 5,
+      "signups": 20000,
+      "retained": 3127,
+      "retention": 0.15635,
+      "contribution": 84817.46999999997,
+      "gmv": 471208.73000000004
+    },
+    {
+      "period": 10,
+      "cohorts": 4,
+      "signups": 15817,
+      "retained": 2343,
+      "retention": 0.14813175697034836,
+      "contribution": 62262.590000000026,
+      "gmv": 345903.58
+    },
+    {
+      "period": 11,
+      "cohorts": 3,
+      "signups": 11928,
+      "retained": 1711,
+      "retention": 0.14344399731723675,
+      "contribution": 44774.03999999999,
+      "gmv": 248745.18999999994
+    },
+    {
+      "period": 12,
+      "cohorts": 2,
+      "signups": 7842,
+      "retained": 1105,
+      "retention": 0.14090793165008927,
+      "contribution": 28726.920000000006,
+      "gmv": 159593.96000000002
+    },
+    {
+      "period": 13,
+      "cohorts": 1,
+      "signups": 4043,
+      "retained": 528,
+      "retention": 0.130596092010883,
+      "contribution": 13969.860000000008,
+      "gmv": 77611.23000000008
+    }
+  ],
+  "calendar_pooled": [
+    {
+      "period": 0,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 19106,
+      "retention": 0.3980416666666667,
+      "contribution": 473313.5500000001,
+      "gmv": 2825239.1899999995
+    },
+    {
+      "period": 1,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 9505,
+      "retention": 0.19802083333333334,
+      "contribution": 265176.94,
+      "gmv": 1492705.1
+    },
+    {
+      "period": 2,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 9898,
+      "retention": 0.20620833333333333,
+      "contribution": 313043.5900000001,
+      "gmv": 1739132.9799999995
+    },
+    {
+      "period": 3,
+      "cohorts": 12,
+      "signups": 48000,
+      "retained": 9602,
+      "retention": 0.20004166666666667,
+      "contribution": 298235.0800000001,
+      "gmv": 1656862.7599999995
+    },
+    {
+      "period": 4,
+      "cohorts": 11,
+      "signups": 43911,
+      "retained": 8458,
+      "retention": 0.1926168841520348,
+      "contribution": 255170.56000000003,
+      "gmv": 1417615.8699999999
+    },
+    {
+      "period": 5,
+      "cohorts": 10,
+      "signups": 39927,
+      "retained": 7370,
+      "retention": 0.18458687103964735,
+      "contribution": 217984.91999999995,
+      "gmv": 1211028.7300000007
+    },
+    {
+      "period": 6,
+      "cohorts": 9,
+      "signups": 35806,
+      "retained": 6281,
+      "retention": 0.17541752778863878,
+      "contribution": 184861.30000000002,
+      "gmv": 1027005.2099999996
+    },
+    {
+      "period": 7,
+      "cohorts": 8,
+      "signups": 31816,
+      "retained": 5451,
+      "retention": 0.1713288911239628,
+      "contribution": 155098.15,
+      "gmv": 861656.0099999999
+    },
+    {
+      "period": 8,
+      "cohorts": 7,
+      "signups": 27783,
+      "retained": 4626,
+      "retention": 0.16650469711694202,
+      "contribution": 130097.02000000005,
+      "gmv": 722758.6799999998
+    },
+    {
+      "period": 9,
+      "cohorts": 6,
+      "signups": 23784,
+      "retained": 3761,
+      "retention": 0.15813151698620923,
+      "contribution": 103212.80999999995,
+      "gmv": 573405.4299999997
+    },
+    {
+      "period": 10,
+      "cohorts": 5,
+      "signups": 20000,
+      "retained": 3011,
+      "retention": 0.15055,
+      "contribution": 81061.59000000001,
+      "gmv": 450342.70999999996
+    },
+    {
+      "period": 11,
+      "cohorts": 4,
+      "signups": 15817,
+      "retained": 2343,
+      "retention": 0.14813175697034836,
+      "contribution": 62759.09000000001,
+      "gmv": 348661.92000000016
+    },
+    {
+      "period": 12,
+      "cohorts": 3,
+      "signups": 11928,
+      "retained": 1676,
+      "retention": 0.14050972501676728,
+      "contribution": 43939.63000000001,
+      "gmv": 244109.53
+    },
+    {
+      "period": 13,
+      "cohorts": 2,
+      "signups": 7842,
+      "retained": 1063,
+      "retention": 0.13555215506248405,
+      "contribution": 27351.60000000002,
+      "gmv": 151954.27000000005
+    },
+    {
+      "period": 14,
+      "cohorts": 1,
+      "signups": 4043,
+      "retained": 512,
+      "retention": 0.1266386346772199,
+      "contribution": 13271.49,
+      "gmv": 73730.67000000001
+    }
+  ],
+  "january_tenure": [
+    {
+      "period": 0,
+      "retention": 0.42765273311897106
+    },
+    {
+      "period": 1,
+      "retention": 0.2077665100173139
+    },
+    {
+      "period": 2,
+      "retention": 0.20034627751669554
+    },
+    {
+      "period": 3,
+      "retention": 0.19342072718278505
+    },
+    {
+      "period": 4,
+      "retention": 0.184763789265397
+    },
+    {
+      "period": 5,
+      "retention": 0.1694286420974524
+    },
+    {
+      "period": 6,
+      "retention": 0.17338609943111552
+    },
+    {
+      "period": 7,
+      "retention": 0.16497650259708138
+    },
+    {
+      "period": 8,
+      "retention": 0.1617610685134801
+    },
+    {
+      "period": 9,
+      "retention": 0.1563195646796933
+    },
+    {
+      "period": 10,
+      "retention": 0.15335147167944596
+    },
+    {
+      "period": 11,
+      "retention": 0.1432104872619342
+    },
+    {
+      "period": 12,
+      "retention": 0.1387583477615632
+    },
+    {
+      "period": 13,
+      "retention": 0.130596092010883
+    }
+  ],
+  "program": {
+    "eligible": 10237,
+    "natural_late": 0.15570968057047962,
+    "natural_hits": 1594,
+    "fast_starters": 14246,
+    "churn_reduction": 0.21738557222167754,
+    "churn_reduction_lo": 0.20656180842072472,
+    "churn_reduction_hi": 0.22881598638378559,
+    "or": 0.2049228842474043,
+    "cm_gap_90": 29.577704553464606,
+    "cm_gap_90_lo": 28.59190300332239,
+    "cm_gap_90_hi": 30.563506103606823,
+    "cm_gap_365": 132.13555264769334,
+    "cm_gap_365_lo": 126.8231428017727,
+    "cm_gap_365_hi": 137.44796249361397,
+    "q1_n": 3515,
+    "eligible_churn": 0.27166161961512164,
+    "crude_cm_yes": 54.31540960199893,
+    "crude_cm_no": 22.430480157352772
+  },
+  "scenarios": [
+    {
+      "lift": 0.02,
+      "causal_share": 0.5,
+      "credit": 0.0,
+      "benefit": 13526.716524544368,
+      "retained_customers": 22.25376102833313,
+      "redeemers": 1259.1179999999997,
+      "cost": 409.48,
+      "net": 13117.236524544369,
+      "benefit_cost": 33.033888161923336,
+      "name": "Reminder, conservative",
+      "value_gap": 132.13555264769334
+    },
+    {
+      "lift": 0.04,
+      "causal_share": 0.5,
+      "credit": 0.0,
+      "benefit": 27053.433049088737,
+      "retained_customers": 44.50752205666626,
+      "redeemers": 1402.436,
+      "cost": 409.48,
+      "net": 26643.953049088737,
+      "benefit_cost": 66.06777632384667,
+      "name": "Reminder, base",
+      "value_gap": 132.13555264769334
+    },
+    {
+      "lift": 0.04,
+      "causal_share": 0.5,
+      "credit": 0.0,
+      "benefit": 6055.739230276344,
+      "retained_customers": 44.50752205666626,
+      "redeemers": 1402.436,
+      "cost": 409.48,
+      "net": 5646.259230276344,
+      "benefit_cost": 14.788852276732303,
+      "name": "Reminder, using only the 60-day gap",
+      "value_gap": 29.577704553464606
+    },
+    {
+      "lift": 0.06,
+      "causal_share": 0.25,
+      "credit": 10.0,
+      "benefit": 20290.074786816553,
+      "retained_customers": 33.380641542499696,
+      "redeemers": 1545.7539999999997,
+      "cost": 15867.019999999997,
+      "net": 4423.054786816556,
+      "benefit_cost": 1.2787577495217475,
+      "name": "$10 credit, low",
+      "value_gap": 132.13555264769334
+    },
+    {
+      "lift": 0.08,
+      "causal_share": 0.5,
+      "credit": 10.0,
+      "benefit": 54106.866098177474,
+      "retained_customers": 89.01504411333252,
+      "redeemers": 1689.072,
+      "cost": 17300.199999999997,
+      "net": 36806.66609817748,
+      "benefit_cost": 3.1275283579483175,
+      "name": "$10 credit, base",
+      "value_gap": 132.13555264769334
+    },
+    {
+      "lift": 0.12,
+      "causal_share": 0.75,
+      "credit": 10.0,
+      "benefit": 121740.44872089932,
+      "retained_customers": 200.2838492549982,
+      "redeemers": 1975.7079999999999,
+      "cost": 20166.559999999998,
+      "net": 101573.88872089933,
+      "benefit_cost": 6.036748395408009,
+      "name": "$10 credit, high",
+      "value_gap": 132.13555264769334
+    },
+    {
+      "lift": 0.08,
+      "causal_share": 0.5,
+      "credit": 10.0,
+      "benefit": 12111.478460552687,
+      "retained_customers": 89.01504411333252,
+      "redeemers": 1689.072,
+      "cost": 17300.199999999997,
+      "net": -5188.72153944731,
+      "benefit_cost": 0.7000773667675917,
+      "name": "$10 credit, base, 60-day gap only",
+      "value_gap": 29.577704553464606
+    }
+  ],
+  "break_even_credit_365": 0.019130020365049193,
+  "break_even_credit_90": 0.14507500256089317,
+  "break_even_reminder_365": 0.0006054388724077928,
+  "pilot": {
+    "baseline_rebook": 0.15570968057047962,
+    "target_lift": 0.06,
+    "per_arm": 656,
+    "weeks": 9.996678714467128,
+    "eligible_churn": 0.27166161961512164,
+    "churn_mde": 0.07115436338993186,
+    "per_week": 196.8653846153846
+  },
+  "checks": {
+    "overlap": 0.0,
+    "primary_n": 20900.0,
+    "naive_n": 21002.0,
+    "naive_overlap": 0.0,
+    "naive_churn_early": 0.14743061280571584,
+    "naive_churn_not": 0.42793646167298166,
+    "month1_completed": 0.19802083333333334,
+    "month1_any_status": 0.20645833333333333
+  },
+  "assumptions": {
+    "message_cost": 0.04,
+    "redemption": 0.7,
+    "credit": 10.0,
+    "causal_share_base": 0.5
+  }
+}

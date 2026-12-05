@@ -1,0 +1,4 @@
+check_name,n,flagged,rate_a,rate_b
+primary_overlap,20900,0.0,,
+naive_day30_contrast,21002,0.0,0.14743061280571584,0.42793646167298166
+month1_status_trap,48000,,0.19802083333333334,0.20645833333333333
